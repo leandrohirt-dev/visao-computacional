@@ -1,25 +1,23 @@
 # Visão computacional com Python e OpenCV
 
-Códigos, foto e vídeos da aula **OpenCV: Imagens e Vídeos com Python**, do Curso de Python Completo da Academify.
-
-**[Baixar tudo em ZIP](https://github.com/leandrohirt-dev/visao-computacional/archive/refs/heads/main.zip)**
+Códigos da aula **OpenCV: Imagens e Vídeos com Python**, do Curso de Python Completo da Academify.
 
 ## Como começar
 
-1. Baixe o ZIP e extraia a pasta. Se você usa Git, pode clonar o repositório:
+1. Baixe o projeto pelo GitHub ou use `git clone https://github.com/leandrohirt-dev/visao-computacional.git`.
+2. Na aba **Materiais** da aula, abra cada link do Pexels. Baixe os três vídeos em Full HD (1920 × 1080) e salve na pasta de `preparar.py` com os nomes abaixo.
 
-   ```shell
-   git clone https://github.com/leandrohirt-dev/visao-computacional.git
-   ```
+   | Vídeo | Nome do download |
+   | --- | --- |
+   | Praça | `praca-original.mp4` |
+   | Rua | `rua-original.mp4` |
+   | Saguão | `saguao-original.mp4` |
 
-2. Abra a pasta no PyCharm.
-3. No terminal, instale o OpenCV. O NumPy vem junto.
+3. Abra a pasta no PyCharm e execute no terminal `pip install opencv-python`. O NumPy vem junto.
+4. Execute `preparar.py` uma vez e espere aparecer “Tudo pronto”. Ele preserva os downloads e cria `praca.jpg`, `praca.mp4`, `rua.mp4` e `saguao.mp4`. Se repetir, ele substitui essas quatro saídas. Mantenha o arquivo `alinhamento.csv` no projeto. Ele corrige o movimento da câmera do saguão.
+5. Execute `abrir.py`. Para digitar junto com a aula, crie seus programas com outros nomes na mesma pasta.
 
-   ```shell
-   pip install opencv-python
-   ```
-
-Os programas prontos já estão na pasta. Para digitar junto com a aula, crie os arquivos com outro nome, como `meu_abrir.py`, e mantenha todos na mesma pasta da foto e dos vídeos.
+A compressão pode mudar alguns valores dos pixels e a contagem do mapa de calor. No teste com os arquivos preparados, o maior valor foi 54, enquanto na gravação foi 58. Isso é esperado. Confira se a foto tem o formato `(820, 1080, 3)` e se o vermelho predomina no colete do cachorro.
 
 ## Programas, na ordem da aula
 
@@ -51,7 +49,3 @@ Conte as caixas de cada quadro e escreva o número no canto do vídeo. Tente faz
 - **Erro de divisão no `calor.py`:** use um vídeo com algum movimento. Se nada mudar, o maior valor é zero e a divisão não funciona.
 
 Testado com Python 3.14, OpenCV 5.1 e NumPy 2.6.
-
-## Filmagens
-
-Os vídeos vieram do Pexels: [praça](https://www.pexels.com/video/people-walking-near-the-royal-palace-in-turin-11479760/), [rua](https://www.pexels.com/video/4835653/) e [saguão](https://www.pexels.com/video/black-and-white-video-of-people-853889/).

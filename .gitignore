@@ -9,3 +9,7 @@ rua_vazia.png
 calor.png
 caixas.mp4
 contagem.mp4
+
+# Midias baixadas ou preparadas localmente
+*.mp4
+praca.jpg
