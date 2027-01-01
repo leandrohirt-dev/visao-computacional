@@ -1,0 +1,10 @@
+.venv/
+.idea/
+__pycache__/
+
+# Arquivos criados pelos programas
+cachorro.png
+vazia.png
+rua_vazia.png
+calor.png
+caixas.mp4
